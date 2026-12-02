@@ -1,5 +1,7 @@
 # 药盒 · MedBox
 
+**简体中文** | [English](README_EN.md)
+
 安卓上的极简**吃药记录 + 到点提醒** App，带**桌面小组件**（适配小米 HyperOS / MIUI 与 OPPO ColorOS 桌面）。
 纯本地存储，不联网、不上传、无账号，数据只留在你自己手机上。
 
