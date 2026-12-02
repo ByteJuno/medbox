@@ -123,7 +123,7 @@ Technical highlights:
 | Parent container clicks hijacking button clicks | Only the header date/counter launches the app; check-in buttons have separate non-overlapping hit targets |
 | Stale yesterday data after midnight | Internal midnight alarm triggers a refresh, with a 30-minute `updatePeriodMillis` fallback |
 
-## Known Limitations (v0.2)
+## Known Limitations
 
 - Local-only storage; migrating to another phone currently requires manually copying `/data/data/com.medbox/files/medbox.json` (no UI export yet).
 - Expected dose counts are calculated from each medication's creation date; changing dose times does not retroactively adjust past statistics.
