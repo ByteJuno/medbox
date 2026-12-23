@@ -155,4 +155,4 @@ Chinese OEM ROMs require granting **Auto-start / Background activity** so widget
 
 ## License
 
-[MIT](LICENSE). Intended solely for personal logging and reminders; this app does not provide medical advice — always follow your doctor's instructions.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Intended solely for personal logging and reminders; this app does not provide medical advice — always follow your doctor's instructions.

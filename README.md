@@ -155,4 +155,4 @@ app/src/main/res/
 
 ## License
 
-[MIT](LICENSE)。仅用于记录与提醒，不提供任何医疗建议；用药请遵医嘱。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。仅用于记录与提醒，不提供任何医疗建议；用药请遵医嘱。
